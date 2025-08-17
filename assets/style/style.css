@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.hero{
+    background-image: url("/assets/images/Banner.jpg");
+    background-size: cover;
+    background-position: top;
+    height: 90vh;
+    position: relative;
+}
+
+.hero_section div{
+    height: 70vh;
+}
+
+.btn_icon{
+    width: 18px;
+    height: 10px;
+}
+
+.cooking_section{
+    background-color: black;
+}
+
+.slider{
+    background-color: black;
+}
+
+.testimonial_section{
+    background-color: #ffc107;
+}
+
+.footer_section{
+    background-color: black;
+}
+
+.custom-placeholder::placeholder {
+  color: white;       
+  opacity: 0.5;       
+}
