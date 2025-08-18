@@ -9,6 +9,7 @@
     background-position: top;
     height: 90vh;
     position: relative;
+    background-repeat: no-repeat;
 }
 
 .hero_section div{
